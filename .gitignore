@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.git_backup/
+src/config/firebase-service-account.json
+movigo.zip
