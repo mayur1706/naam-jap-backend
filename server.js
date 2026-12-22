@@ -70,7 +70,7 @@ const PORT = process.env.PORT || 5001;
 const startServer = async () => {
   await connectDB();
   app.listen(PORT, () => {
-    console.log(`Naam Jap server is running on port ${PORT}`);
+    console.log(`Jap server is running on port ${PORT}`);
   });
 };
 
