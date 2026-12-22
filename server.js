@@ -32,7 +32,7 @@ app.use("/uploads", express.static(uploadsDir));
 app.get("/", (req, res) => {
   res.status(200).json({
     success: true,
-    message: "Naam Jap API server is running",
+    message: "Jap API server is running",
   });
 });
 
