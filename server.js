@@ -6,6 +6,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import connectDB from "./src/config/db.js";
 import adminRoutes from "./src/routes/admin/index.js";
+import userRoutes from "./src/routes/index.js";
 
 dotenv.config();
 
@@ -44,6 +45,9 @@ app.get("/api/health", (req, res) => {
     timestamp: new Date().toISOString(),
   });
 });
+
+// Mount User Website / Mobile App API routes
+app.use("/api", userRoutes);
 
 // Mount Admin Panel API routes
 app.use("/api/admin", adminRoutes);
